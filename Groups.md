@@ -1,7 +1,5 @@
-* Bot groups
-* user groups
-* channel groups
-* UNIX STYLE
+* Groups would consist of **1 or many** _bots_
+* Channels would consist of **1 or many** _groups_
 
 no more chrec, #chan = a group, users need to be in the group
 
