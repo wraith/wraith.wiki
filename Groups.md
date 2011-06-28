@@ -1,3 +1,11 @@
+## Goals
+
+* Fix `.botjoin` not saving
+* Allow segregating certain bots into groups so they can be controlled independently, replacing backup bots
+* Implement `maxbots` and `minbots`
+
+## Groups
+
 * Groups would consist of **1 or many** _bots_
 * Channels would consist of **1 or many** _groups_
 
