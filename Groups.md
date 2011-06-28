@@ -1,11 +1,11 @@
 ## Goals
 
 * Fix `.botjoin` not saving
-** Simply a userfile saving/loading/storage issue
+ * Simply a userfile saving/loading/storage issue
 * Allow segregating certain bots into groups so they can be controlled independently, replacing backup bots
-** MDK-style solution may suffice
+ * MDK-style solution may suffice
 * Implement `maxbots` and `minbots`
-** Groups would not help with this as you either get all or none of a group, picking only a few is the same problem as now, minus saving which channels bots are in
+ * Groups would not help with this as you either get all or none of a group, picking only a few is the same problem as now, minus saving which channels bots are in
 
 ## Groups
 
