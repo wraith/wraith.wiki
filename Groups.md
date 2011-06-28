@@ -8,9 +8,9 @@ no more chrec, #chan = a group, users need to be in the group
 Bot groups -
  * 1 set variable
 
-* Given bots: `bot1, bot2, bot3, ..., botn`
-* Given chans: `#chan1, #chan2, #chan3, ..., #chann`
-* Using groups: `group1, group2, group3, ..., groupn`
+* Given bots: `bot1, bot2, bot3, ..., botN`
+* Given chans: `#chan1, #chan2, #chan3, ..., #chanN`
+* Using groups: `group1, group2, group3, ..., groupN`
 
 ## Adding bots to groups
 <pre>
