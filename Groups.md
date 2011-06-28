@@ -37,13 +37,14 @@ bot4
 ### A better solution
 Proposed is obvious interface but means rewriting every command with an equivalent group cmd.
 
-#### Using .g
+#### Using groupcmd
 <pre>
-.g group1 +chan #chan1
-.g group1 +chan #chan2
-.g group2 +chan #chan3
-.g group1 netmsg #chan1 test
-.g group1 bc * dump mode #chan1 +i
+.gc group1 +chan #chan1
+.gc group1 +chan #chan2
+.gc group2 +chan #chan1
+.gc group2 +chan #chan3
+.gc group1 netmsg #chan1 test
+.gc group1 bc * dump mode #chan1 +i
 </pre>
 
 #### Console like command
