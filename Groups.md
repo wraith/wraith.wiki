@@ -36,16 +36,27 @@ bot4
 
 ### A better solution
 Proposed is obvious interface but means rewriting every command with an equivalent group cmd.
-Another solution would be:
+
+#### Using .g
 <pre>
-.groupcmd group1 +chan #chan1
-.groupcmd group1 +chan #chan2
-.groupcmd group2 +chan #chan3
-.groupcmd group1 netmsg #chan1 test
-.groupcmd group1 bc * dump mode #chan1 +i
+.g group1 +chan #chan1
+.g group1 +chan #chan2
+.g group2 +chan #chan3
+.g group1 netmsg #chan1 test
+.g group1 bc * dump mode #chan1 +i
 </pre>
 
- * This solution requires every cmd_() function be updated to have a 'Group *group' parameter, and then to have the bot use it accordingly.
+#### Console like command
+<pre>
+.group group1
+.+chan #chan1
+.+chan #chan2
+.+chan group2 #chan3
+.group
+-> group1
+</pre>
+
+ * Both solutions require every cmd_() function be updated to have a 'Group *group' parameter, and then to have the bot use it accordingly.
 <pre>
  Cmd(Group group)
         if Bot is NOT is group
