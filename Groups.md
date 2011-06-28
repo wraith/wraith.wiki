@@ -1,0 +1,75 @@
+* Bot groups
+* user groups
+* channel groups
+* UNIX STYLE
+
+no more chrec, #chan = a group, users need to be in the group
+
+Bot groups -
+ * 1 set variable
+
+* Given bots: `bot1, bot2, bot3, ..., botn`
+* Given chans: `#chan1, #chan2, #chan3, ..., #chann`
+* Using groups: `group1, group2, group3, ..., groupn`
+
+## Adding bots to groups
+<pre>
+.+botset bot1 group group1
+.+botset bot1 group group2
+.+botset bot2 group group2
+.+botset bot3 group group1
+.+botset bot4 group group1
+</pre>
+
+<pre>
+GROUP 1         GROUP 2
+-------         -------
+bot1            bot1
+bot3            bot2
+bot4
+</pre>
+
+## Joining groups to channels
+<pre>
+.groupjoin #chan1 group1
+.groupjoin #chan2 group1
+.groupjoin #chan3 group2
+</pre>
+
+### A better solution
+Proposed is obvious interface but means rewriting every command with an equivalent group cmd.
+Another solution would be:
+<pre>
+.groupcmd group1 +chan #chan1
+.groupcmd group1 +chan #chan2
+.groupcmd group2 +chan #chan3
+.groupcmd group1 netmsg #chan1 test
+.groupcmd group1 bc * dump mode #chan1 +i
+</pre>
+
+ * This solution requires every cmd_() function be updated to have a 'Group *group' parameter, and then to have the bot use it accordingly.
+<pre>
+ Cmd(Group group)
+        if Bot is NOT is group
+                return
+        ...
+</pre>
+ * This could even be solved with a wrapper over every cmd in the dcc() and r_simul() code.
+ * Perhaps just in the core_binds.c interface.
+
+## Potential problems
+<pre>
+.+chan #chan1
+</pre>
+
+ * Should this join the entire botnet? (consisting of possibly 200 bots and 10 groups)
+ * Or should it default to no bots joining if groups exist?
+ * Should there be a 'group-default' variable for these situations?
+ * Or should only bots not in groups join?
+
+## Maxbots
+Along with groups comes the maxbots feature.
+<pre>
+.groupcmd group1 +chan #chan1
+.chanset #chan1 maxbots 10
+</pre>
