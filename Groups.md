@@ -6,6 +6,7 @@
  * MDK-style solution may suffice
 * Implement `maxbots` and `minbots`
  * Groups would not help with this as you either get all or none of a group, picking only a few is the same problem as now, minus saving which channels bots are in
+ * May only want _certain_ bots to participate in joining, not +B bots for instance.
 
 ## Groups
 
