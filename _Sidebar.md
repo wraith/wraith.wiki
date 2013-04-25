@@ -1,1 +1,1 @@
-* GettingStarted
+* [[GettingStarted]]
