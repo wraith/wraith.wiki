@@ -91,3 +91,35 @@ Saving userfile...
 </pre>
 9. The bot will automatically connect to EFNet
 
+# Next steps
+
+1. Read over the help for hub-only commands
+<pre>
+.help
+</pre>
+2. Read over leaf-only commands
+<pre>
+.bl help
+</pre>
+3. Read over help for channel flags, user flags, and settings
+<pre>
+.help chaninfo
+.help whois
+.help set
+</pre>
+4. Assign some bots to do DNS lookups on hosts to match bans, handle floods, handle limits, assign voices/ops
+<pre>
+.chattr somebot +rfly
+</pre>
+5. Assign a bot to allow DCC Chat
+<pre>
+.chattr somebot +c
+</pre>
+6. Customize your botnet
+<pre>
+.set realname This is the realname all bots will use
+.chanset default +voice
+.chattr myuser +v
+</pre>
+
+
