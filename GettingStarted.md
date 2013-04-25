@@ -23,7 +23,7 @@ hubnick IP
 7. Run hub
 <pre>
 $ ./hub
-[shatow] -hub- initiated (42371)
+[pack] -hub- initiated (42371)
 </pre>
 
 ## Connect to Hub
@@ -37,7 +37,7 @@ telnet hubip hubport
 myusername
 Enter your password
 [password]
-Connected to hub, running [shatow] Wraith v1.4.3-385-g9fe105a(d) (1365199376)
+Connected to hub, running [pack] Wraith v1.4.3-385-g9fe105a(d) (1365199376)
 </pre>
 2. Set your console settings
 <pre>
@@ -69,7 +69,23 @@ botnick2 IP2
 7. Run bots
 <pre>
 $ ./wraith
-[shatow] -botnick- initiated (41552)
-[shatow] -botnick2- initiated (34723)
+[pack] -botnick- initiated (41552)
+[pack] -botnick2- initiated (34723)
 </pre>
 8. Look on Hub connection, it will tell you what to do to add the leaf bot.
+<pre>
+[16:15:57] Telnet connection: alt.dotdev.org[67.43.228.158]/18424
+[16:15:58] Refused bryan@alt.dotdev.org (invalid bot handle: botnick) (Add with '.newleaf botnick -telnet!bryan@alt.dotdev.org')
+.newleaf botnick -telnet!bryan@alt.dotdev.org
+Added new leaf: blah
+Added host '-telnet!bryan@alt.dotdev.org' to leaf: blah
+Bot config line (prefix host with '+' if ipv6):
+blah * alt.dotdev.org
+Saving userfile...
+[16:16:44] Telnet connection: alt.dotdev.org[67.43.228.158]/19044
+[16:16:45] Sending encrypted link handshake to blah...
+[16:16:45] Linked to blah.
+*** Linked to blah.
+</pre>
+9. The bot will automatically connect to EFNet
+
