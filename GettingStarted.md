@@ -1,8 +1,10 @@
 # Configure a PackConfig
 
-Create a pack.cfg according to http://wraith.botpack.net/wiki/PackConfig
+Create a pack.cfg according to http://wraith.botpack.net/wiki/PackConfig. This should contain only a list of hubs you plan to setup and should remain the same for every bot that you setup. This is a 1-time step. Save this file somewhere safe as you will need it for every bot you setup in the future.
 
 # Setup Hubs
+
+Do this on each shell that you want to run a hub on.
 
 1. Download or compile a wraith binary
 2. Initialize the binary with your PackConfig
