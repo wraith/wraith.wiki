@@ -22,7 +22,8 @@ hubnick IP
 6. Save+exit
 7. Run hub
 <pre>
-./hub
+# ./hub
+[shatow] -hub- initiated (42371)
 </pre>
 
 ## Connect to Hub
@@ -45,3 +46,27 @@ Connected to hub, running [shatow] Wraith v1.4.3-385-g9fe105a(d) (1365199376)
 
 
 # Setup Leaf bots
+
+1. Download or compile a wraith binary
+2. Initialize the binary with your PackConfig
+<pre>
+./hub -Q
+[now paste in your pack config when prompted]
+</pre>
+3. Enter bot config
+<pre>
+./wraith -C
+</pre>
+4. Enter binary password
+5. Add each bot that should run on _this shell only_
+<pre>
+botnick IP
+botnick2 IP2
+</pre>
+6. Save+exit
+7. Run bots
+<pre>
+# ./wraith
+[shatow] -botnick- initiated (41552)
+[shatow] -botnick2- initiated (34723)
+</pre>
