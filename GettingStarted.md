@@ -79,15 +79,15 @@ $ ./wraith
 [16:15:57] Telnet connection: alt.dotdev.org[67.43.228.158]/18424
 [16:15:58] Refused bryan@alt.dotdev.org (invalid bot handle: botnick) (Add with '.newleaf botnick -telnet!bryan@alt.dotdev.org')
 .newleaf botnick -telnet!bryan@alt.dotdev.org
-Added new leaf: blah
-Added host '-telnet!bryan@alt.dotdev.org' to leaf: blah
+Added new leaf: botnick
+Added host '-telnet!bryan@alt.dotdev.org' to leaf: botnick
 Bot config line (prefix host with '+' if ipv6):
-blah * alt.dotdev.org
+botnick * alt.dotdev.org
 Saving userfile...
 [16:16:44] Telnet connection: alt.dotdev.org[67.43.228.158]/19044
-[16:16:45] Sending encrypted link handshake to blah...
-[16:16:45] Linked to blah.
-*** Linked to blah.
+[16:16:45] Sending encrypted link handshake to botnick...
+[16:16:45] Linked to botnick.
+*** Linked to botnick.
 </pre>
 9. The bot will automatically connect to EFNet
 
@@ -121,5 +121,4 @@ Saving userfile...
 .chanset default +voice
 .chattr myuser +v
 </pre>
-
 
