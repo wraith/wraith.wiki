@@ -7,12 +7,12 @@ Create a pack.cfg according to http://wraith.botpack.net/wiki/PackConfig
 1. Download or compile a wraith binary
 2. Initialize the binary with your PackConfig
 <pre>
-./hub -Q
+$ ./hub -Q
 [now paste in your pack config when prompted]
 </pre>
 3. Enter bot config
 <pre>
-./hub -C
+$ ./hub -C
 </pre>
 4. Enter binary password
 5. Add the hub information at the top or bottom. Nothing else needs to change.
@@ -22,7 +22,7 @@ hubnick IP
 6. Save+exit
 7. Run hub
 <pre>
-# ./hub
+$ ./hub
 [shatow] -hub- initiated (42371)
 </pre>
 
@@ -47,15 +47,17 @@ Connected to hub, running [shatow] Wraith v1.4.3-385-g9fe105a(d) (1365199376)
 
 # Setup Leaf bots
 
+Do this on each shell you want to run bots on.
+
 1. Download or compile a wraith binary
 2. Initialize the binary with your PackConfig
 <pre>
-./hub -Q
+$ ./wraith -Q
 [now paste in your pack config when prompted]
 </pre>
 3. Enter bot config
 <pre>
-./wraith -C
+$ ./wraith -C
 </pre>
 4. Enter binary password
 5. Add each bot that should run on _this shell only_
@@ -66,7 +68,8 @@ botnick2 IP2
 6. Save+exit
 7. Run bots
 <pre>
-# ./wraith
+$ ./wraith
 [shatow] -botnick- initiated (41552)
 [shatow] -botnick2- initiated (34723)
 </pre>
+8. Look on Hub connection, it will tell you what to do to add the leaf bot.
