@@ -33,21 +33,10 @@ telnet hubip hubport
 </pre>
 2. When presented with a blank link, enter your username and then your password
 <pre>
-
 myusername
-
 Enter your password
-
-<password>
-
+[password]
 Connected to hub, running [shatow] Wraith v1.4.3-385-g9fe105a(d) (1365199376)
-                        __  __   __
-__  _  ______________  |__|/  |_|  |__
-\ \/ \/ /\_  __ \__  \ |  \    _\  |  \
- \     /  |  | \// __ \|  ||  | |   \  \
-  \/\_/   |__|  (____  /__||__| |___|  /
-                     \/              \/
-
 </pre>
 2. Set your console settings
 <pre>
