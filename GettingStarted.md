@@ -85,15 +85,15 @@ $ ./wraith
 </pre>
 8. Look on Hub connection, it will tell you what to do to add the leaf bot.
 <pre>
-[16:15:57] Telnet connection: alt.dotdev.org[67.43.228.158]/18424
-[16:15:58] Refused bryan@alt.dotdev.org (invalid bot handle: botnick) (Add with '.newleaf botnick -telnet!bryan@alt.dotdev.org')
-.newleaf botnick -telnet!bryan@alt.dotdev.org
+[16:15:57] Telnet connection: somehost.com[10.11.23.54]/18424
+[16:15:58] Refused bryan@somehost.com (invalid bot handle: botnick) (Add with '.newleaf botnick -telnet!bryan@somehost.com')
+.newleaf botnick -telnet!bryan@somehost.com
 Added new leaf: botnick
-Added host '-telnet!bryan@alt.dotdev.org' to leaf: botnick
+Added host '-telnet!bryan@somehost.com' to leaf: botnick
 Bot config line (prefix host with '+' if ipv6):
-botnick * alt.dotdev.org
+botnick * somehost.com
 Saving userfile...
-[16:16:44] Telnet connection: alt.dotdev.org[67.43.228.158]/19044
+[16:16:44] Telnet connection: somehost.comg[10.11.23.54]/19044
 [16:16:45] Sending encrypted link handshake to botnick...
 [16:16:45] Linked to botnick.
 *** Linked to botnick.
