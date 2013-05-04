@@ -1,3 +1,12 @@
+# Overview
+
+ Wraith uses HUBs to link leaf bots together. Only the leaf bots connect to IRC. Bots have 2 configurations, the PackConfig and the BotConfig. The PackConfig defines what pack it is, what hubs you have, who the owner is and your encryption keys. Your first task is to create *1* PackConfig and to save this somewhere safe. Next you will setup your hubs. Then you will setup the leaf bots. If you follow all of the directions and suggestions, you should be finished very quickly.
+
+ Wraith binaries are 'initialized' with a PackConfig and can never be re-initialized. This binds the binary to your botnet. After the binary is initialized, you configure its BotConfig to tell the binary what bots and vhosts it should use from that shell.
+
+ From there, you can control your entire botnet via telnetting directly to a HUB. You can also .relay to a hub via a leaf bot, and get on a (+c chathub) leaf bot via DCC chat. Once on a hub, most commands control the net as a whole. For example, '''+chan''', '''+user''' and '''chanset''' will automatically sync all changes with all other bots on the botnet. Controlling individual bots can be achieved with '''botcmd.''' All commands are documented in '''help.'''
+
+
 # Configure a PackConfig
 
 Create a pack.cfg according to http://wraith.botpack.net/wiki/PackConfig. This should contain only a list of hubs you plan to setup and should remain the same for every bot that you setup. This is a 1-time step. Save this file somewhere safe as you will need it for every bot you setup in the future.
