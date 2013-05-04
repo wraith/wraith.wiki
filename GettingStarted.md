@@ -131,3 +131,6 @@ Saving userfile...
 .chattr myuser +v
 </pre>
 
+## IRC
+
+  If you have any further questions feel free to ask in #wraith on EFnet. Be warned though that we expect that you have read all of the necessary documentation first.
