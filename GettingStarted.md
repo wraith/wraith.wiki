@@ -24,6 +24,8 @@ $ ./hub -Q
 3. Enter bot config
 <pre>
 $ export EDITOR=nano
+or
+$ setenv EDITOR nano
 $ ./hub -C
 </pre>
 4. Enter binary password
@@ -70,6 +72,8 @@ $ ./wraith -Q
 3. Enter bot config
 <pre>
 $ export EDITOR=nano
+or
+$ setenv EDITOR nano
 $ ./wraith -C
 </pre>
 4. Enter binary password
