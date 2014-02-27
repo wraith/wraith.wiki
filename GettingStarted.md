@@ -118,7 +118,7 @@ Saving userfile...
 .help whois
 .help set
 </pre>
-4. Assign some bots to do DNS lookups on hosts to match bans, handle floods, handle limits, assign voices/ops
+4. Assign some bots to do DNS lookups on hosts to match bans, handle floods, handle limits, assign voices/ops. Note that this will no longer be needed in 1.5.
 <pre>
 .chattr somebot +rfly
 </pre>
