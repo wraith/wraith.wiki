@@ -15,7 +15,7 @@ Create a pack.cfg according to http://wraith.botpack.net/wiki/PackConfig. This s
 
 Do this on each shell that you want to run a hub on.
 
-1. Download or compile a wraith binary
+1. Download or compile a wraith binary for use as a hub with `./configure && make && cp wraith hub`
 2. Initialize the binary with your PackConfig
 <pre>
 $ ./hub -Q
@@ -60,7 +60,7 @@ Connected to hub, running [pack] Wraith v1.4.3-385-g9fe105a(d) (1365199376)
 
 Do this on each shell you want to run bots on.
 
-1. Download or compile a wraith binary
+1. Download or compile a wraith binary for use a leaf with `./configure && make`
 2. Initialize the binary with your PackConfig
 <pre>
 $ ./wraith -Q
