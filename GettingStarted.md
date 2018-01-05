@@ -43,6 +43,7 @@ $ ./hub
 ## Connect to Hub
 
 1. Telnet
+This should be done over SSH on a local connection to the hub's system.
 <pre>
 telnet hubip hubport
 </pre>
