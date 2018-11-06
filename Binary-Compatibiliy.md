@@ -13,6 +13,6 @@
 
 ## Centos/Redhat
   These require _.i686_ packages.
-  * openssl.i686
+  * openssl-libs.i686
   * glibc.i686
   * libgcc.i686
