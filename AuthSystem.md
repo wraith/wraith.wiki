@@ -5,7 +5,6 @@ The [[AuthSystem]] is a system for securely logging into a botnet or for securel
 ### This content was mirrored and is available from GitHub Pages:
 
 * [https://wraith.github.io/wraith](https://wraith.github.io/wraith) (select **auth.html**)
-* [https://silv3rr.github.io/wraith](https://silv3rr.github.io/wraith) (select **auth.html**)
 
 ---
 
