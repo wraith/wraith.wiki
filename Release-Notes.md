@@ -1,1 +1,0 @@
-See [UPDATES](https://github.com/wraith/wraith/blob/maint/doc/UPDATES.md)

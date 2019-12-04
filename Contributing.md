@@ -1,1 +1,1 @@
-See http://github.com/wraith/wraith/blob/master/CONTRIBUTING.md
+See [CONTRIBUTING.md](../blob/master/CONTRIBUTING.md)
