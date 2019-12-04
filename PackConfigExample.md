@@ -17,7 +17,7 @@ SALT2 ThTQF8IFeEe5ox0i
 ```
 
 ## 1.2.16.1 (legacy)
- * http://wraith.botpack.net/wiki/PackConfig?version=28
+ * [[PackConfig28]]
 ```
 PACKNAME mypackname
 SHELLHASH 6e8e5b2448356bb48f642dd18115aaaaca7b6dcb
