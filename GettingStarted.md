@@ -29,9 +29,14 @@ $ setenv EDITOR nano
 $ ./hub -C
 ```
 4. Enter binary password
-5. Add the hub information at the top or bottom. Nothing else needs to change.
+5. Add the hub information at the top or bottom.
 ```
 hubnick IP
+```
+You should also add a reachable TCP Portrange on the Hub, which will be used for Updating the Botnet.
+```
+! portmin 60000
+! portmax 60100
 ```
 6. Save+exit
 7. Run hub
