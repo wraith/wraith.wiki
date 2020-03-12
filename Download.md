@@ -55,7 +55,7 @@ Where `...` = botpack.net
 
 
 ## Development/Testing
- **stable** and **devel** are both development branches of the upcoming release. You should be in constant contact with bryan and #wraith-devel on EFNet if using these. You should also always consult bryan before upgrading to newer versions to make sure you do not have to manually fix any bugs which crept up.
+ **stable** and **devel** are both development branches of the upcoming release.
 
 ### Branches
 ### Maint (Next Maintenance release)
