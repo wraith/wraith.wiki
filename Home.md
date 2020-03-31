@@ -22,10 +22,6 @@ Where `...` = botpack.net
 
 Also see our other [[MailingLists]]
 
-## Current Stable Version
-~~[milestone:1.4.8](milestone:1.4.8)~~ (Crossed out just means it has been released)
-
-
 ## Planned milestones
 [[PlannedMilestones]]
 
