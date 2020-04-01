@@ -9,50 +9,26 @@
 Where `...` = botpack.net
 
 ## Releases
-* [1.4.9 ChangeLog](https://github.com/wraith/wraith/blob/v1.4.9/doc/UPDATES.md)
-* [1.3.5 ChangeLog](http://github.com/wraith/wraith/raw/v1.3.5/doc/UPDATES)
-* [1.2.17 ChangeLog](http://github.com/wraith/wraith/raw/v1.2.17/doc/UPDATES)
+* [1.4.10 ChangeLog](https://github.com/wraith/wraith/blob/v1.4.10/doc/UPDATES.md)
+
 
 ### Pre-Compiled Binaries (Recommended)
   * See GettingStarted for setup guide.
 
-#### 1.4.9
+#### 1.4.10
   * [wraith.FreeBSD-release.tar.gz](http://botpack.net/wraith.FreeBSD-release.tar.gz)
   * [wraith.Linux-release.tar.gz](http://botpack.net/wraith.Linux-release.tar.gz)
-  * [wraith.OpenBSD-release.tar.gz](http://botpack.net/wraith.OpenBSD-release.tar.gz)
-  * [wraith.SunOS-release.tar.gz](http://botpack.net/wraith.SunOS-release.tar.gz)
-
-#### 1.3.5
-  * [wraith.FreeBSD-v1.3.5.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/FreeBSD/tags/wraith.FreeBSD-v1.3.5.tar.gz)
-  * [wraith.Linux-v1.3.5.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/Linux/tags/wraith.Linux-v1.3.5.tar.gz)
-  * [wraith.OpenBSD-v1.3.5.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/OpenBSD/tags/wraith.OpenBSD-v1.3.5.tar.gz)
-  * [wraith.SunOS-v1.3.5.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/SunOS/tags/wraith.SunOS-v1.3.5.tar.gz)
-
-#### 1.2.17
-  * [wraith.FreeBSD-v1.2.17.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/FreeBSD/tags/wraith.FreeBSD-v1.2.17.tar.gz)
-  * [wraith.Linux-v1.2.17.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/Linux/tags/wraith.Linux-v1.2.17.tar.gz)
-  * [wraith.OpenBSD-v1.2.17.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/OpenBSD/tags/wraith.OpenBSD-v1.2.17.tar.gz)
-  * [wraith.SunOS-v1.2.17.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/bins/SunOS/tags/wraith.SunOS-v1.2.17.tar.gz)
 
 #### Pre-Compiled Binary Caveats
   * openssl is required to be installed
-  * The FreeBSD binary requires port **misc/compat7x**
-  * Pre-compiled binaries are 32bit. Install any needed 32bit compatibility packages on 64bit systems.
-  * debian/ubuntu: ia32-libs
-  * FreeBSD: sysinstall -> Configure -> Distributions -> [X] lib32
-  * SunOS bin is for Open Solaris 111b+. No guarantee it will work on any other Solaris. Compile it yourself if it doesn't work.
+  * The FreeBSD binary may require the **misc/compat11x-amd64** package on FreeBSD 12+.
+  * Pre-compiled binaries are 64bit.
 
 ### Source
   * Also see [[Compiling]]
 
-#### 1.4.9
-  * [wraith-v1.4.9.tar.gz](http://botpack.net/wraith-release.tar.gz)
-#### 1.3.5
-  * [wraith-v1.3.5.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/src/tags/wraith-v1.3.5.tar.gz)
-#### 1.2.17
-  * [wraith-v1.2.17.tar.gz](http://downloads.sourceforge.net/project/wraithbotpack/src/tags/wraith-v1.2.17.tar.gz)
-
-
+#### 1.4.10
+  * [wraith-v1.4.10.tar.gz](http://botpack.net/wraith-release.tar.gz)
 
 ## Development/Testing
  **stable** and **devel** are both development branches of the upcoming release.
