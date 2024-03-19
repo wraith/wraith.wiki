@@ -78,7 +78,7 @@ drwx------  5 bryan  bryan      512 May 22 23:37 ../
 ```
 .chattr THEHUB +u
 ```
-  1. Grab a [http://www.samueladams.com beer], some guacamole and chips [**required**]
+  1. Grab a [beer](https://www.samueladams.com), some guacamole and chips [**required**]
   1. Check status of update with **.netver**
   1. **Once the entire update is done be sure to disable the cleartext botlink**
 ```
